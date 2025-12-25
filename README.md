@@ -12,7 +12,7 @@
 - **Dirección Completa:** 101 The Westgate, Queen Street, Oxford OX1 1PB, Reino Unido
 
 ### Contacto
-- **Teléfono:** +44 1278 226747
+- **Teléfono:** +447347577940
 - **Email Corporativo:** info@simplelivingstore.co.uk
 - **Sitio Web:** www.simplelivingstore.co.uk
 - **Facebook:** https://www.facebook.com/Living.Store.eg
@@ -263,7 +263,7 @@ web simple living/
 | Provincia | Oxfordshire |
 | Código Postal | OX1 1PB |
 | Dirección | 101 The Westgate, Queen Street, Oxford OX1 1PB |
-| Teléfono | +44 1278 226747 |
+| Teléfono | +447347577940 |
 | Email | info@simplelivingstore.co.uk |
 | Web | www.simplelivingstore.co.uk |
 | Companies House | 7447333 |
@@ -310,7 +310,7 @@ web simple living/
 ✅ Provincia: Oxfordshire
 ✅ Código Postal: OX1 1PB
 ✅ Dirección: 101 The Westgate, Queen Street, Oxford OX1 1PB, Reino Unido
-✅ Teléfono: +44 1278 226747
+✅ Teléfono: +447347577940
 ✅ Email: info@simplelivingstore.co.uk
 ✅ Web: www.simplelivingstore.co.uk
 ✅ Companies House: 7447333
